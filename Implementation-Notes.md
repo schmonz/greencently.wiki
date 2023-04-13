@@ -20,6 +20,15 @@ Introducing a time window long enough to write a commit message also introduces 
 1. Write a `MyThingyPlanner` that discovers all tests in a project the same way `MyThingy` itself would. (See `JUnit5Planner` for an easy example, since JUnit 5 lets us call its test-discovery API. Your `MyThingy` implementation may prove more difficult.)
 1. Write a `MyThingyListener` that registers callbacks for each test and the entire test run, then compares two `MyThingySummary` objects: one for the tests we were expecting to run, and one for the tests that actually ran. (See `JUnit5Listener` for an example.)
 
-# Implementations known to be wished for
+# Desired integrations
 
-Please help! Or add what's on your wishlist.
+- JUnit 4
+- TestNG
+- Maven
+- IntelliJ
+- Eclipse
+- VSCode
+- Jest
+- ?
+
+Please make sure we're aware of what's on your wishlist. And we'd be grateful, of course, for code contributions.
