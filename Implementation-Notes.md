@@ -15,7 +15,7 @@ Introducing a time window long enough to write a commit message also introduces 
 - An ill-intentioned teammate could prepare a change that would turn tests red, stash it, run tests green, pop the stash, and commit before the pre-commit hook would stop them. I don't think WATWG adds new attack surface; our bad-actor teammate would probably prefer to simply disable the pre-commit hook.
 - A test-infected teammate, seeing tests green, might suddenly remember one more thing they wanted to include in the commit and rush to get it in before the time window. Our well-intentioned teammate would hopefully have learned by then that commits are fast and we can just make two of them.
 
-# Adding support for another JVM-hosted test framework
+# Integrating with another JVM-hosted test framework
 
 1. Write a `MyThingyPlanner` that discovers all tests in a project the same way `MyThingy` itself would. (See `JUnit5Planner` for an easy example, since JUnit 5 lets us call its test-discovery API. Your `MyThingy` implementation may prove more difficult.)
 1. Write a `MyThingyListener` that registers callbacks for each test and the entire test run, then compares two `MyThingySummary` objects: one for the tests we were expecting to run, and one for the tests that actually ran. (See `JUnit5Listener` for an example.)
