@@ -18,17 +18,6 @@
   Say, because it winds up getting shipped in a `.jar` by mistake?
 - How can a project override where the timestamp file goes?
 
-# Completeness
-
-- JUnit 4
-- TestNG
-- Maven
-- IntelliJ
-- Eclipse
-- VSCode
-- Jest
-- ?
-
 # Organization
 
 - Each impl in its own repo, or one big repo with all of them?
