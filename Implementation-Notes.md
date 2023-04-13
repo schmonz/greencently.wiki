@@ -29,6 +29,11 @@ Introducing a time window long enough to write a commit message also introduces 
 - Eclipse
 - VSCode
 - Jest
+- CMake
+- GoogleTest
+- Unity
+- CppUTest
+- Check
 - ?
 
 Please make sure we're aware of what's on your wishlist. And we'd be grateful, of course, for code contributions.
