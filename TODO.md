@@ -1,6 +1,4 @@
-# Before release
-
-## Correctness
+# Correctness
 
 - Add automated tests
 - What are dynamic tests? Am I counting them the same as JUnit?
@@ -10,7 +8,7 @@
 - Be able to accumulate results from Gradle with parallel Test Executors
 - Be able to run our own tests in parallel (requires unique-per-test names for the timestamp file)
 
-## Usability
+# Usability
 
 - What do we mean by "all tests", exactly?
 - Is it obvious _when_ to add this to your project?
@@ -20,7 +18,7 @@
   Say, because it winds up getting shipped in a `.jar` by mistake?
 - How can a project override where the timestamp file goes?
 
-## Completeness
+# Completeness
 
 - JUnit 4
 - TestNG
@@ -31,7 +29,7 @@
 - Jest
 - ?
 
-## Organization
+# Organization
 
 - Each impl in its own repo, or one big repo with all of them?
 - Each impl ships its own `.jar`, or one big `.jar` with all of them?
