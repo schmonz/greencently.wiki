@@ -1,13 +1,4 @@
-Abstractly, the algorithm is a sequence of guard clauses:
-
-1. Do nothing new if the tests that just ran were not all green
-2. Do nothing new if they were not all the tests that could possibly have been run
-3. Do nothing (this is new) if we're about to _unnecessarily_ run all possible tests again
-
-Concretely, this implementation accomplishes (1) and (2) via JUnit callbacks and (3) by making it possible for an
-external program to decide.
-
-### Other implementations
+# Things that exist
 
 Gradle has a build cache. If you run `./gradlew test` all green and then run it again without having changed anything,
 it knows not to run the tests again. Benefits: no additional pre-commit logic, no time window for changing what's being
@@ -26,7 +17,7 @@ A clever IntelliJ Run Configuration can do the trick, via [@rradczewski](https:/
 
 If and only if the "Before launch" task succeeds, the shell script will run.
 
-### Additional possibilities
+# Things that perhaps could exist
 
 IntelliJ has Run -> Test History, but the on-disk representation is not updated anywhere near real time. If it did, the
 following command would approximately get you to the next problem, which is deducing all-green or not from the results:
