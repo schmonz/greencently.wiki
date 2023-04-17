@@ -13,3 +13,7 @@ Can you add WATWG to your TCR setup? Probably not with a pre-_commit_ hook, but 
 Infinitest provides more timely code-writing feedback than running tests manually later. WATWG doesn’t do anything to shorten that feedback loop, but it does shorten the slightly broader loop that includes commits, and it accomplishes this by avoiding a redundant (i.e., feedback-free) step.
 
 Can you use WATWG and Infinitest together? Definitely. They’re orthogonal: Infinitest will (probably) never run all the tests, but if it does, WATWG will (probably) save you a little time.
+
+# `make`
+
+The job of a build tool like `make` (or `gradle`, et al.) is to hold a single complete map of the dependencies between source files and generated files, along with instructions for turning the former into the latter. With a well-written `Makefile`, you can define a target that runs the tests if and only if any source files have changed.
