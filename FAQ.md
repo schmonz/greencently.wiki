@@ -35,7 +35,7 @@ By contrast, spend a few minutes adding a tiny JUnit extension to your project i
 
 Yes. A time window long enough to write a commit message is a time window long enough to commit something new without running the tests on it. A well-intentioned test driver might very occasionally do this by mistake. A bad actor doesn't need to win this race condition when they can just turn off the pre-commit hook. Either way, if your build pipeline also runs the tests, there's nothing new to worry about here. (And if it doesn't, fix that pronto, then come back and consider optimizing your developers' commit flow.)
 
-_Not_ speeding up your commits is also risky:
+_Not_ speeding up your safe commits is also risky:
 
 - If commits are safe because they're automatically tested, but the tests are (doubly) slow, people will tend to make commits that are bigger and riskier
 - If commits are fast because nothing causes tests to get run, people might make mistakes they wish they hadn't
