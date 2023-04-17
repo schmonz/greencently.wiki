@@ -10,6 +10,6 @@ Can you add WATWG to your TCR setup? Probably not with a pre-_commit_ hook, but 
 
 [Infinitest](https://infinitest.github.io/) is an IDE plugin that observes the code being changed, deduces which tests could be affected, and continuously runs those.
 
-Infinitest provides more timely code-writing feedback than running tests manually later. WATWG doesn’t do anything to shorten that feedback loop, but it does shorten the slightly broader loop that includes commits, and it accomplishes this by avoiding a redundant step that provides no additional feedback.
+Infinitest provides more timely code-writing feedback than running tests manually later. WATWG doesn’t do anything to shorten that feedback loop, but it does shorten the slightly broader loop that includes commits, and it accomplishes this by avoiding a redundant (i.e., feedback-free) step.
 
 Can you use WATWG and Infinitest together? Definitely. They’re orthogonal: Infinitest will (probably) never run all the tests, but if it does, WATWG will (probably) save you a little time.
