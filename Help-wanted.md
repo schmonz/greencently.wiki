@@ -1,1 +1,0 @@
-Do you know how to collect and combine results from parallel Test Executors in Gradle? Then we could stop needing users to set `maxParallel` to 1.
